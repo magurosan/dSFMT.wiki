@@ -1,6 +1,8 @@
 AVX-512対応ブランチはこちらです
-https://github.com/magurosan/dSFMT/tree/AVX512
 
+* https://github.com/magurosan/dSFMT/tree/AVX512
+
+# なぜいまAVX-512なのか
 実は、dSFMTのlungの更新ってワードオーダの反転とXORを繰り返してるだけなので、普通に更新処理の並列化が割と簡単にできちゃうんですよね
 私も含めて誰もやらなかったのが不思議。
 
